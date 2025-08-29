@@ -1,0 +1,26 @@
+ <div id="contenedor">
+  <div id="div-titulo">
+    <h3>Ejercicio 2 - Iniciar Sesión</h3>
+  </div>
+  <div class="div-completar">
+    <label for="nombre">Nombre usuario:</label>
+    <input type="text" id="nombre" placeholder="Tu nombre" [(ngModel)]="nombre">
+  </div>
+
+  <div class="div-completar">
+    <label for="clave">Clave:</label>
+    <input type="password" id="clave" placeholder="Tu clave" [(ngModel)]="clave">
+  </div>
+
+  <div id="div-boton">
+    <button (click)="validarUsuario()">Ingresar</button>
+  </div>
+  <h3>Ingresar para el Ejercicio 1</h3>
+
+  <div *ngIf="!mostrarBienvenidos && usuarioValido">
+    <app-bienvenidos></app-bienvenidos>
+  </div>
+  <div *ngIf="!mostrarBienvenidos && !usuarioValido">
+    <app-error></app-error>
+  </div>
+</div>

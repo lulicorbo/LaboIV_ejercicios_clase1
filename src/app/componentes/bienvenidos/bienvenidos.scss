@@ -1,0 +1,42 @@
+#contenedor{
+  margin-top: 35px;
+  border: 5px solid turquoise;
+  border-radius: 15px;
+
+}
+
+.completar{
+  display: flex;
+  justify-content: left;
+  padding: 4px;
+  font-size: medium;
+  margin-top: 10px;
+}
+
+button{
+  width: 130px;
+  height: 50px;
+  font-size: small;
+  border: 5px solid turquoise;
+  background-color: paleturquoise;
+  border-radius: 15%;
+}
+
+input{
+  margin-left: 15px;
+  font-size: medium;
+}
+
+#div-titulo{
+  display: flex;
+  background-color: paleturquoise;
+  justify-content: center;
+  border-radius: 5px;
+}
+
+
+#botones{
+  display: flex;
+  justify-content: space-around;
+  padding: 15px;
+}

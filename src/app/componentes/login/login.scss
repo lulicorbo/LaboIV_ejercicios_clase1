@@ -1,0 +1,47 @@
+#contenedor{
+  height: 380px;
+  width: 450px;
+  border: 5px solid palevioletred;
+  border-radius: 15px;
+}
+
+#div-titulo{
+  border-radius: 5px;
+  background-color: pink;
+  display: flex;
+  justify-content: center;
+}
+
+.div-completar{
+  display: flex;
+  justify-content: left;
+  padding: 10px;
+  font-size: large;
+  margin-top: 30px;
+}
+
+#div-boton{
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+button{
+  width: 120px;
+  height: 70px;
+  font-size: large;
+  border: 5px solid palevioletred;
+  background-color: pink;
+  border-radius: 15%;
+}
+
+input{
+  margin-left: 15px;
+  font-size: large;
+}
+
+h3{
+  display: flex;
+  justify-content: center;
+  font-size: large;
+}
